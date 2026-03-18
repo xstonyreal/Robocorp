@@ -1,0 +1,10 @@
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13  # 或 3.11，与你的解释器版本一致
+  - pip=23.0
+  - pip:
+    - rpaframework
+    - robocorp-tasks
+    - robocorp-browser  # 如果需要浏览器自动化
+    # - pdfplumber       # 按需添加PDF处理库
